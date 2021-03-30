@@ -67,6 +67,7 @@
 ***
 
 ## Visual Aid
-![Schema](https://drawsql.app/solo-11/diagrams/stopify/embed)
+![Schema]
+https://drawsql.app/solo-11/diagrams/stopify/embed
 ***
  
