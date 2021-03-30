@@ -67,5 +67,5 @@
 ***
 
 ## Visual Aid
-/Users/keithtaylor/Desktop/drawSQL-export-2021-03-30_10_46.png
+![Schema](https://Users/keithtaylor/Desktop/drawSQL-export-2021-03-30_10_46.png)
 ***
