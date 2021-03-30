@@ -21,15 +21,15 @@
 
 ## Playlists
 
-| Attribute Name | Attribute Type | Constraints
-|---|---|---|
-| id | integer | Primary Key, Not Null |
-| title | varchar | Not Null |
-| description | varchar | Nullable |
-| image | varchar | Nullable |
-| userId | integer | Foreign Key, Not Null |
-| createdAt | datetime | Not Null |
-| updatedAt | datetime | Not Null |
+| Attribute Name | Attribute Type | Constraints           |
+|:-:             |:-:             |:-:                    |
+| id             | integer        | Primary Key, Not Null |
+| title          | varchar        | Not Null              |
+| description    | varchar        | Nullable              |
+| image          | varchar        | Nullable              |
+| userId         | integer        | Foreign Key, Not Null |
+| createdAt      | datetime       | Not Null              |
+| updatedAt      | datetime       | Not Null              |
 
 ### Model Associations:
 * `userId` references `Users` table.
@@ -38,13 +38,13 @@
 
 ## Likes
 
-| Attribute Name | Attribute Type | Constraints
-|---|---|---|
-| id | integer | Primary Key, Not Null |
-| songUrl | varchar | Not Null |
-| userId | integer | Foreign Key, Not Null |
-| createdAt | datetime | Not Null |
-| updatedAt | datetime | Not Null |
+| Attribute Name | Attribute Type | Constraints           |
+|:-:             |:-:             |:-:                    |
+| id             | integer        | Primary Key, Not Null |
+| songUrl        | varchar        | Not Null              |
+| userId         | integer        | Foreign Key, Not Null |
+| createdAt      | datetime       | Not Null              |
+| updatedAt      | datetime       | Not Null              |
 
 ### Model Associations:
 * `userId` references `Users` table.
@@ -53,13 +53,13 @@
 
 ## Follows
 
-| Attribute Name | Attribute Type | Constraints
-|---|---|---|
-| id | integer | Primary Key, Not Null |
-| songUrl | varchar | Not Null |
-| userId | integer | Foreign Key, Not Null |
-| createdAt | datetime | Not Null |
-| updatedAt | datetime | Not Null |
+| Attribute Name | Attribute Type | Constraints           |
+|:-:             |:-:             |:-:                    |
+| id             | integer        | Primary Key, Not Null |
+| songUrl        | varchar        | Not Null              |
+| userId         | integer        | Foreign Key, Not Null |
+| createdAt      | datetime       | Not Null              |
+| updatedAt      | datetime       | Not Null              |
 
 ### Model Associations:
 * `userId` references `Users` table.
