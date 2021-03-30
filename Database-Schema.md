@@ -2,14 +2,14 @@
 
 ## Users
 
-| Attribute Name | Attribute Type | Constraints
-|---|---|---|
-| id | integer | Primary Key, Not Null |
-| username | varchar | Not Null |
-| email | varchar | Not Null |
-| password | varchar | Not Null |
-| createdAt | datetime | Not Null |
-| updatedAt | datetime | Not Null |
+| Attribute Name | Attribute Type | Constraints           |
+|:-:             |:-:             |:-:                    |
+| id             | integer        | Primary Key, Not Null |
+| username       | varchar        | Not Null              |
+| email          | varchar        | Not Null              |
+| password       | varchar        | Not Null              |
+| createdAt      | datetime       | Not Null              |
+| updatedAt      | datetime       | Not Null              |
 
 ### Model Associations:
 * Unique index on `[username, email]`
