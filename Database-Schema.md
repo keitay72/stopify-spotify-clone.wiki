@@ -67,7 +67,5 @@
 ***
 
 ## Visual Aid
-![Schema]
-(https://drawsql.app/solo-11/diagrams/stopify/embed)
+/Users/keithtaylor/Desktop/drawSQL-export-2021-03-30_10_46.png
 ***
- 
