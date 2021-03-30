@@ -68,4 +68,3 @@
 
 ## Visual Aid
 ![Schema](https://user-images.githubusercontent.com/70104445/113023930-cb0af600-914b-11eb-9c1e-b18c13b67fde.png)
-***
