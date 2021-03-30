@@ -1,5 +1,3 @@
-## User-facing routes
-
 ### `/` 
 Splash page
 Shows splash page with buttons linking users to signup and login pages.
